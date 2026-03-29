@@ -32,8 +32,7 @@ A simple Python script to automatically **organize your files by type**, handle 
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/yourusername/file-organizer.git
-cd file-organizer
+git clone https://github.com/darkdevx-ops/cli_smartfileorganizer.git
 ```
 
 2. Make sure Python 3.x is installed. No external libraries are required.
@@ -45,13 +44,13 @@ cd file-organizer
 ### Organize a folder
 
 ```bash
-python organizer.py --path /path/to/your/folder
+python main.py --path /path/to/your/folder
 ```
 
 ### Dry-run mode (preview changes)
 
 ```bash
-python organizer.py --path /path/to/your/folder --dry-run
+python main.py --path /path/to/your/folder --dry-run
 ```
 
 ### Duplicate handling
@@ -119,7 +118,3 @@ python organizer.py --path /path/to/your/folder --dry-run
 ## 📝 License
 
 MIT License. Free to use and modify.
-
-```
-
-```
